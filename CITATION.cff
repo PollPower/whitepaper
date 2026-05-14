@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "PollPower: A Renewable Energy Economy on Midnight (Preface and Addenda, v10.0)"
+message: "If you reference this work, please cite it as below."
+type: report
+authors:
+  - family-names: Lobb
+    given-names: Garrett
+    affiliation: PollPower
+    orcid: ""
+abstract: >-
+  PollPower is a verified-renewable energy network deployed in rural Kenya,
+  with on-chain settlement on Midnight, hardware-attested metering,
+  multi-party multi-signature governance, and a cooperative ownership
+  structure. This release contains the Preface and six Addenda explaining
+  the design rationale, hardware and software architecture, and economic
+  model of the network — covering the token economics, edge infrastructure,
+  attestation cryptography, daily user flows, cooperative settlement, and
+  broader implications for energy markets, carbon credits, and
+  sovereign-monetary policy. The corresponding Kenya VASP-aligned regulatory
+  disclosure document is forthcoming, pending finalization of the Draft VASP
+  Regulations, 2026.
+keywords:
+  - renewable energy
+  - blockchain
+  - Midnight
+  - zero-knowledge
+  - Kenya
+  - cooperative
+  - tokenization
+  - energy-backed token
+  - VASP
+  - Africa
+  - solar
+license: CC-BY-4.0
+version: "10.0"
+date-released: 2026-05-15
+url: "https://github.com/PollPower/whitepaper"
+repository-code: "https://github.com/PollPower/whitepaper"
