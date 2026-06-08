@@ -26,6 +26,16 @@ The formal Kenya VASP-aligned regulatory disclosure document is a separate work 
 
 PDF and .docx exports of every document are in [`export/`](./export/).
 
+### Companion analytical study
+
+Alongside the descriptive whitepaper, an analytical companion document is published in [`study/`](./study/):
+
+| Document | What it covers |
+|---|---|
+| [Tokenomics and Long-Run Societal Outcomes Study v11](./study/Tokenomics_and_Societal_Outcomes_Study_v11.md) | Rigorous structural analysis of the EBT system: parameter inventory and sensitivity, equilibrium at scale, failure modes, comparison to WIR / stablecoins / Odum, adoption scenarios, distributional effects, macroeconomic interactions, cross-border dynamics, collapse analysis, and political-economy posture. |
+
+The Whitepaper describes **what PollPower is**. The Study analyzes **how it behaves under scrutiny**. Read the Whitepaper first.
+
 ### Forthcoming
 
 **PollPower White Paper — Kenya VASP-aligned regulatory disclosure** (working title, version 10.x)
