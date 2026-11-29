@@ -87,7 +87,7 @@ The smart contracts that enforce the rules described in this whitepaper are publ
 
 - **[`PollPower/contracts`](https://github.com/PollPower/contracts)** — the Compact source for the Energy-Backed Token (EBT v8), TariffRegistry, Living Dividend v3 and the hardware-ring council (Multisig v8, 2-of-3), live on Midnight Preprod since 2026-11-26, with on-chain addresses, explorer links and design notes. Earlier generations (ProducerRegistry, community poll, the Preview pilot contracts) remain in the repository as history.
 
-Hardware designs, firmware, and a formal specification will be published after the first real-world EBT mint is recorded.
+Hardware designs, firmware, and a formal specification will be published at a later milestone.
 
 ---
 
